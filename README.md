@@ -6,7 +6,7 @@
 
 > Practical, code-first walkthroughs of the OWASP Top 10 (2021) for a Node.js + Express + React + PostgreSQL SaaS. Every risk is paired with a vulnerable example, the fix, and a test that proves the fix works.
 
-This isn't a theory dump. It's the working notebook I built while hardening the [Forsman CRM](https://github.com/batuhan-satilmis/forsman-crm-showcase) and several client SaaS engagements. Each chapter is scoped to a single OWASP category and contains:
+This isn't a theory dump. It's the working notebook I built while hardening the [Forsman CRM](https://github.com/batuhan-satilmis/forsman-crm-showcase). Each chapter is scoped to a single OWASP category and contains:
 
 - The **vulnerable pattern** (a small Express handler that has the bug).
 - The **fix**, with reasoning.
@@ -20,7 +20,7 @@ Read in order if you're learning. Skip around if you're searching for "how do I 
 ## Audience
 
 - **Engineers** retrofitting security into an existing Node/Express/React app.
-- **AppSec hires** evaluating my hands-on depth — every example is something I've done in production.
+- **AppSec hires** evaluating my hands-on depth — every example comes from hands-on work on a real codebase.
 - **Hiring managers** wanting to verify that "OWASP Top 10" on a resume isn't a buzzword.
 
 ## Stack assumed
@@ -54,7 +54,7 @@ The patterns generalize, but examples are concrete.
 
 ## Companion repos
 
-- 🛡️ [**forsman-crm-showcase**](https://github.com/batuhan-satilmis/forsman-crm-showcase) — production application of these controls.
+- 🛡️ [**forsman-crm-showcase**](https://github.com/batuhan-satilmis/forsman-crm-showcase) — these controls applied to a real multi-tenant SaaS.
 - 🎯 [**threat-modeling-framework**](https://github.com/batuhan-satilmis/threat-modeling-framework) — STRIDE worksheets that pair well with this guide.
 
 ---

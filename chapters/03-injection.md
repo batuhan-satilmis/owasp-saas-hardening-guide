@@ -152,7 +152,7 @@ test('UNION attack against search returns no rows', async () => {
 });
 ```
 
-## Pitfalls I've seen in production reviews
+## Pitfalls I've run into in code review
 
 | Pitfall | Why |
 |---|---|

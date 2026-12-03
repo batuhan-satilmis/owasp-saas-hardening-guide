@@ -122,7 +122,7 @@ test('Viewer cannot reach admin-only endpoint', async () => {
 
 Run this on every CI build. If it passes when one of the layers is removed, your test isn't testing what it claims.
 
-## Pitfalls I've seen in production reviews
+## Pitfalls I've run into in code review
 
 | Pitfall | Why it bites |
 |---|---|
